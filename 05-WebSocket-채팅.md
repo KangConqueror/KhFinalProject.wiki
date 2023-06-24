@@ -232,7 +232,7 @@ public class ChatSocketServer extends TextWebSocketHandler {
         </html>
 ```
 
-###쿼리문
+### 쿼리문
 
 ```xml
  <insert id="insertChatMessage" parameterType="java.util.Map">
