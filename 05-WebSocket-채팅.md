@@ -67,7 +67,7 @@ public class ChatSocketServer extends TextWebSocketHandler {
     }
 
     /**
-     * 클라이언트가 보낸 메시지를 DB에 저장하고 다시 보내줌
+     * 이벤트가 발생하면 서버가 내용을 전달
      * WebSocketSession과 HttpSession을 연결해주는 ttpSessionHandshakeInterceptor 추가
      * 
      * @param session
