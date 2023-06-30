@@ -235,19 +235,17 @@ public class ChatSocketServer extends TextWebSocketHandler {
 ### 쿼리문
 
 ```xml
- <insert id="insertChatMessage" parameterType="java.util.Map">
+  <insert id="insertChatMessage" parameterType="java.util.Map">
         INSERT INTO CHAT_MESSAGE 
         (
         	NO,
         	SENDER, 
-        	<!-- RECIPIENT,  -->
         	MESSAGE
         )
         VALUES 
         (
         	SEQ_CHAT_MESSAGE_NO.NEXTVAL,
         	#{sender}, 
-        	<!-- #{recipient},  -->
         	#{message}
         )
     </insert>
